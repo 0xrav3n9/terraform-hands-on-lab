@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello Terraform</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Abstract circles-only background -->
+    <div class="bg" aria-hidden="true">
+      <div
+        class="orb orb--1 tint-a"
+        data-depth="0.10"
+        style="--dur: 18s; --fx: 22px; --fy: 14px"
+      ></div>
+      <div
+        class="orb orb--2 tint-b"
+        data-depth="0.18"
+        style="--dur: 16s; --fx: 18px; --fy: 16px"
+      ></div>
+      <div
+        class="orb orb--3 tint-b"
+        data-depth="0.08"
+        style="--dur: 20s; --fx: 26px; --fy: 12px"
+      ></div>
+      <div
+        class="orb orb--4 tint-a"
+        data-depth="0.22"
+        style="--dur: 14s; --fx: 16px; --fy: 18px"
+      ></div>
+      <div
+        class="orb orb--5"
+        data-depth="0.30"
+        style="--dur: 12s; --fx: 14px; --fy: 10px"
+      ></div>
+    </div>
+
+    <!-- Topbar with theme toggle -->
+    <div class="topbar">
+      <div class="toggle" aria-label="Theme toggle">
+        <button
+          id="themeBtn"
+          type="button"
+          aria-pressed="false"
+          title="Toggle light/dark"
+        >
+          <span id="themeLabel">Light</span>
+          <span class="switch" aria-hidden="true"
+            ><span class="knob"></span
+          ></span>
+        </button>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <section class="card" role="contentinfo" aria-label="Deployment status">
+        <header class="card__header">
+          <div>
+            <h1 class="title">Hello Terraform!</h1>
+            <p class="subtitle">
+              Deployed via <span class="pill">Github CI/CD</span> using
+              <code>Terraform</code>, hosted on <code>AWS S3</code>.
+            </p>
+          </div>
+
+          <div class="badge" title="Static site deployment">
+            <span class="dot" aria-hidden="true"></span>
+            Static · S3
+          </div>
+        </header>
+
+        <div class="grid">
+          <div class="row">
+            <div class="label">Pipeline</div>
+            <p class="value">Github CI/CD → Terraform → AWS S3</p>
+          </div>
+
+          <div class="row">
+            <div class="label">Build</div>
+            <p class="value">Built: <code>__TIMESTAMP__</code></p>
+          </div>
+        </div>
+
+        <footer class="card__footer">
+          <span>Status: <strong class="status">OK</strong></span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
